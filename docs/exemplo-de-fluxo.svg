@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+<title id="title">Da cobrança ao comprovante</title><desc id="desc">Fluxo ilustrativo com dados fictícios de um imóvel e uma cobrança paga.</desc>
+<rect width="900" height="300" rx="22" fill="#102833"/>
+<text x="32" y="51" fill="#fff" font-family="system-ui,sans-serif" font-size="27" font-weight="700">Da unidade ao comprovante</text>
+<text x="33" y="79" fill="#b7d4d8" font-family="system-ui,sans-serif" font-size="15">Exemplo ilustrativo, com dados fictícios</text>
+<g fill="#20404a"><rect x="32" y="109" width="245" height="146" rx="14"/><rect x="327" y="109" width="245" height="146" rx="14"/><rect x="622" y="109" width="245" height="146" rx="14"/></g>
+<g fill="#98e1cb" font-family="system-ui,sans-serif" font-weight="700" font-size="15"><text x="53" y="147">01 · IMÓVEL</text><text x="348" y="147">02 · COBRANÇA</text><text x="643" y="147">03 · PAGAMENTO</text></g>
+<g fill="#fff" font-family="system-ui,sans-serif" font-size="24" font-weight="650"><text x="53" y="183">Casa 02</text><text x="348" y="183">Luz · dezembro</text><text x="643" y="183">Pago</text></g>
+<g fill="#d5e5e7" font-family="system-ui,sans-serif" font-size="16"><text x="53" y="218">Prédio de exemplo</text><text x="348" y="218">R$ 135,00</text><text x="643" y="218">Comprovante anexado</text></g>
+<g stroke="#98e1cb" stroke-width="2" fill="none"><path d="M288 181h26m-7-7 7 7-7 7"/><path d="M583 181h26m-7-7 7 7-7 7"/></g>
+</svg>
